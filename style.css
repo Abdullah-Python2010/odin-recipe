@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins';
+}
+
+body{
+    background-color: #FBFEFB;
+    width: 100%;
+    height: 100vh;
+}
+
+h1{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 40px;
+    color: #2C5530;
+}
+
+.header-img{
+    width: 75%;
+    height: 60vh;
+    margin: 10px auto 0;
+
+}
+
+img{
+    display: block;
+    border-radius: 20px;
+}
+
+.btn{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.btn a{
+    outline: none;
+    border: none;
+    border-radius: 15px;
+    padding: 16px 25px;
+    font-size: 16px;
+    background-color: #739E82;
+    color: #FBFEFB;
+    margin: 0px 20px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn a:hover{
+    background-color: #2C5530;
+    color: #FBFEFB;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+.food-img{
+    width: 45%;
+    height: 75vh;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    /* margin-top: 60px */
+}
+
+header h2{
+    font-size: 35px;
+    font-weight: 400;
+    text-align: left;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+h2::after{
+
+    position: absolute;
+    content: "";
+    background-color: #739E82;
+    width: 30%;
+    height: 3px;
+    bottom: 0px;
+    left: 0px;
+    transition: 0.7s;
+    
+}
+
+h2:hover::after{
+    width: 80%;
+
+}
+
+.food-det{
+    width: 40%;
+    margin: 0px 40px;
+}
+
+
+.food-desc{
+    margin-top: 20px;
+    line-height: 40px;
+}
+
+.food{
+    justify-content: left;
+}
+
+.ingr{
+    margin-top: 90px;
+    padding: 50px 70px;
+    background-color: #2C5530;
+}
+
+.ingr h3{
+    color: #FBFEFB;
+    font-size: 27px;
+    text-align: center  ;
+}
+
+.ingr ul,ol{
+    line-height: 35px;
+}
+
+.ingr li{
+    color: #FBFEFB;
+    font-weight: 300
+}
